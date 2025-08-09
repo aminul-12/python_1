@@ -1,0 +1,6 @@
+def my_function(x):
+    return 5*x
+
+print(my_function(3))
+print(my_function(6))
+print(type(my_function(13.6/6)))
